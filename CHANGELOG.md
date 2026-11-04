@@ -2,6 +2,10 @@
 
 Tüm önemli değişiklikler bu dosyada belgelenir.
 
+## [Unreleased]
+
+- **CI autofix (`.github/workflows/ci-autofix.yml`):** when CI fails on a push, Claude reproduces the failure, fixes the root cause with a test and opens a PR from `ci-autofix/<sha>`. It never pushes to the default branch and may not skip tests, loosen checks or add suppression comments. Needs the `CLAUDE_CODE_OAUTH_TOKEN` secret; without it the job skips.
+
 ## [3.2.0] - 2026-09-27
 
 ### ✨ Eklenenler
