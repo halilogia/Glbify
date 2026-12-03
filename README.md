@@ -263,3 +263,5 @@ GNU General Public License v3.0 (GPLv3)
 ---
 
 _Made with ❤️ for 3D Artists_
+
+- [DESIGN.md](DESIGN.md) — Görsel tasarım sistemi ve bileşen spesifikasyonu
