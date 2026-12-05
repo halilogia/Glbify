@@ -9,6 +9,8 @@
 
 **A browser-based 3D model converter, optimizer, and viewer—with an accompanying CLI (`@glbify/cli`) and Electron desktop shell.** Convert, inspect, preview, and compress `FBX`, `GLB/GLTF`, `OBJ`, `STL`, `PLY`, `3MF`, and `USD/USDZ` assets locally with zero third-party CDN dependencies.
 
+<img src="screenshots/preview.png" alt="Glbify 3D Model Converter & Viewer" width="820" />
+
 ---
 
 ## ✨ Features
