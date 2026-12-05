@@ -1,5 +1,6 @@
 # Glbify
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-success?logo=github)](https://halilogia.github.io/Glbify/)
 [![Version](https://img.shields.io/badge/version-3.2.0-blue.svg)](package.json)
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
 [![Three.js](https://img.shields.io/badge/Three.js-r186-black?logo=three.js)](package.json)
